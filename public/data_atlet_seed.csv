@@ -1,0 +1,1266 @@
+tinggi_badan,berat_badan,jenis_kelamin,usia,cabang_olahraga
+144,38,Laki-laki,13,Anggar
+174,59,Laki-laki,14,Anggar
+158,41,Perempuan,13,Anggar
+170,73,Laki-laki,13,Anggar
+163,50,Laki-laki,12,Anggar
+165,65,Perempuan,13,Anggar
+129,32,Laki-laki,13,Anggar
+155,43,Perempuan,14,Anggar
+160,44,Laki-laki,14,Anggar
+166,42,Laki-laki,15,Anggar
+160,48,Perempuan,13,Anggar
+148,36,Laki-laki,12,Anggar
+165,45,Perempuan,15,Anggar
+150,36,Laki-laki,12,Anggar
+162,55,Laki-laki,14,Anggar
+153,40,Perempuan,14,Atletik
+155,36,Laki-laki,13,Atletik
+156,40,Perempuan,12,Atletik
+165,50,Perempuan,14,Atletik
+156,50,Perempuan,14,Atletik
+161,79,Perempuan,12,Atletik
+174,75,Laki-laki,13,Atletik
+160,42,Laki-laki,13,Atletik
+157,39,Perempuan,12,Atletik
+151,38,Laki-laki,12,Atletik
+160,44,Perempuan,14,Atletik
+159,44,Laki-laki,12,Atletik
+152,70,Perempuan,14,Atletik
+169,54,Laki-laki,14,Atletik
+160,45,Laki-laki,14,Bulu Tangkis
+147,40,Laki-laki,12,Bulu Tangkis
+179,84,Laki-laki,14,Basket
+174,58,Laki-laki,14,Basket
+176,65,Laki-laki,14,Basket
+160,52,Perempuan,14,Basket
+157,52,Laki-laki,14,Basket
+160,53,Perempuan,12,Basket
+165,50,Perempuan,15,Basket
+170,45,Laki-laki,14,Basket
+168,66,Laki-laki,14,Basket
+157,51,Perempuan,13,Basket
+165,58,Laki-laki,14,Basket
+168,47,Laki-laki,14,Basket
+164,44,Laki-laki,14,Basket
+175,75,Laki-laki,13,Basket
+163,42,Laki-laki,13,Basket
+181,73,Laki-laki,13,Basket
+168,52,Laki-laki,14,Basket
+162,62,Perempuan,15,Basket
+180,88,Laki-laki,14,Basket
+162,78,Laki-laki,14,Basket
+165,41,Laki-laki,13,Basket
+161,69,Perempuan,14,Basket
+168,62,Perempuan,14,Basket
+168,58,Laki-laki,14,Basket
+168,60,Laki-laki,14,Basket
+145,45,Perempuan,12,Basket
+176,46,Laki-laki,14,Basket
+168,50,Laki-laki,13,Basket
+157,52,Laki-laki,14,Basket
+168,45,Laki-laki,14,Basket
+169,57,Laki-laki,14,Basket
+150,36,Perempuan,12,Basket
+160,58,Perempuan,14,Basket
+158,62,Perempuan,14,Basket
+160,50,Laki-laki,12,Basket
+159,55,Perempuan,14,Basket
+177,70,Laki-laki,14,Basket
+171,58,Perempuan,14,Basket
+154,42,Perempuan,12,Basket
+172,64,Laki-laki,14,Basket
+175,75,Perempuan,13,Basket
+167,42,Perempuan,13,Basket
+175,75,Laki-laki,14,Basket
+140,39,Perempuan,14,Bola Takraw
+155,41,Perempuan,14,Bola Takraw
+138,36,Perempuan,13,Bola Takraw
+156,45,Perempuan,14,Bola Takraw
+150,45,Perempuan,13,Bola Takraw
+158,53,Perempuan,16,Bola Takraw
+156,54,Perempuan,14,Bola Takraw
+165,69,Perempuan,13,Bola Voli
+177,60,Laki-laki,14,Bola Voli
+150,45,Perempuan,14,Bola Voli
+180,55,Laki-laki,14,Bola Voli
+185,62,Laki-laki,13,Bola Voli
+174,53,Laki-laki,13,Bola Voli
+176,54,Laki-laki,13,Bola Voli
+181,54,Laki-laki,14,Bola Voli
+165,52,Laki-laki,13,Bola Voli
+168,53,Laki-laki,13,Bola Voli
+168,77,Laki-laki,14,Bola Voli
+158,55,Perempuan,13,Bola Voli
+158,40,Laki-laki,14,Bulu Tangkis
+155,43,Perempuan,12,Bulu Tangkis
+165,45,Laki-laki,14,Bulu Tangkis
+170,48,Laki-laki,14,Bulu Tangkis
+165,55,Laki-laki,12,Bulu Tangkis
+159,46,Perempuan,13,Bulu Tangkis
+149,42,Perempuan,13,Bulu Tangkis
+156,50,Laki-laki,12,Bulu Tangkis
+155,45,Laki-laki,12,Bulu Tangkis
+155,37,Laki-laki,14,Bulu Tangkis
+147,45,Perempuan,13,Bulu Tangkis
+140,35,Perempuan,12,Bulu Tangkis
+150,43,Laki-laki,13,Bulu Tangkis
+170,73,Laki-laki,14,Futsal
+165,45,Laki-laki,14,Futsal
+154,37,Laki-laki,14,Futsal
+173,43,Laki-laki,14,Futsal
+162,57,Laki-laki,14,Futsal
+163,44,Laki-laki,14,Futsal
+164,51,Laki-laki,13,Futsal
+157,48,Laki-laki,12,Futsal
+170,74,Laki-laki,13,Futsal
+162,70,Laki-laki,14,Futsal
+168,71,Laki-laki,14,Futsal
+162,50,Laki-laki,14,Futsal
+150,40,Laki-laki,14,Futsal
+163,43,Laki-laki,13,Futsal
+158,64,Laki-laki,13,Futsal
+163,50,Laki-laki,14,Futsal
+171,60,Laki-laki,14,Futsal
+160,49,Laki-laki,14,Futsal
+157,47,Laki-laki,14,Futsal
+168,50,Laki-laki,14,Futsal
+173,60,Laki-laki,13,Futsal
+151,34,Laki-laki,12,Futsal
+161,41,Laki-laki,13,Futsal
+160,47,Laki-laki,14,Futsal
+160,35,Laki-laki,14,Futsal
+164,60,Laki-laki,14,Futsal
+154,40,Laki-laki,14,Futsal
+169,67,Laki-laki,14,Futsal
+165,60,Laki-laki,13,Futsal
+154,43,Laki-laki,12,Futsal
+172,50,Laki-laki,14,Futsal
+165,59,Laki-laki,13,Futsal
+165,44,Laki-laki,14,Futsal
+161,43,Laki-laki,14,Futsal
+163,47,Laki-laki,14,Futsal
+150,37,Laki-laki,13,Futsal
+170,70,Laki-laki,14,Futsal
+150,40,Laki-laki,14,Futsal
+162,58,Laki-laki,14,Futsal
+167,60,Laki-laki,13,Futsal
+167,51,Laki-laki,14,Futsal
+168,62,Laki-laki,14,Futsal
+170,70,Laki-laki,13,Futsal
+172,75,Laki-laki,14,Futsal
+170,50,Laki-laki,14,Futsal
+160,39,Laki-laki,14,Futsal
+170,50,Laki-laki,14,Futsal
+167,50,Laki-laki,14,Futsal
+170,65,Laki-laki,14,Futsal
+168,59,Laki-laki,14,Futsal
+172,54,Laki-laki,14,Futsal
+168,60,Laki-laki,14,Futsal
+151,48,Laki-laki,13,Futsal
+157,40,Laki-laki,14,Futsal
+157,80,Laki-laki,12,Futsal
+155,42,Laki-laki,13,Futsal
+156,46,Laki-laki,13,Futsal
+165,52,Laki-laki,14,Futsal
+175,45,Laki-laki,14,Futsal
+155,40,Laki-laki,8,Futsal
+160,40,Laki-laki,12,Futsal
+155,40,Laki-laki,13,Futsal
+173,70,Laki-laki,14,Futsal
+170,45,Laki-laki,14,Futsal
+166,56,Laki-laki,14,Futsal
+163,65,Laki-laki,14,Futsal
+148,40,Laki-laki,12,Futsal
+164,45,Laki-laki,14,Futsal
+170,73,Laki-laki,14,Futsal
+167,45,Laki-laki,14,Futsal
+161,42,Laki-laki,14,Futsal
+146,51,Laki-laki,13,Futsal
+155,42,Laki-laki,15,Futsal
+160,55,Laki-laki,14,Futsal
+159,47,Laki-laki,12,Futsal
+168,70,Laki-laki,15,Futsal
+148,30,Laki-laki,13,Futsal
+168,50,Laki-laki,14,Futsal
+152,40,Laki-laki,13,Futsal
+154,48,Laki-laki,13,Futsal
+148,38,Laki-laki,12,Futsal
+165,50,Laki-laki,14,Futsal
+168,56,Laki-laki,14,Futsal
+159,50,Laki-laki,14,Futsal
+164,67,Laki-laki,14,Futsal
+167,42,Laki-laki,15,Futsal
+164,45,Laki-laki,14,Futsal
+152,38,Laki-laki,14,Futsal
+166,43,Laki-laki,14,Futsal
+165,46,Laki-laki,14,Futsal
+160,45,Laki-laki,14,Futsal
+152,42,Laki-laki,14,Futsal
+165,57,Laki-laki,14,Futsal
+142,37,Laki-laki,13,Futsal
+165,45,Laki-laki,13,Futsal
+160,55,Laki-laki,14,Futsal
+165,42,Laki-laki,13,Futsal
+164,50,Laki-laki,14,Futsal
+165,35,Laki-laki,13,Futsal
+159,40,Laki-laki,14,Futsal
+167,45,Laki-laki,14,Futsal
+155,58,Laki-laki,12,Judo
+150,45,Perempuan,15,Judo
+170,76,Laki-laki,15,Judo
+167,57,Laki-laki,13,Judo
+155,60,Laki-laki,13,Judo
+170,55,Laki-laki,13,Judo
+172,50,Laki-laki,15,Judo
+170,55,Laki-laki,13,Judo
+170,55,Laki-laki,13,Judo
+170,55,Laki-laki,13,Judo
+159,51,Laki-laki,13,Judo
+142,44,Perempuan,15,Judo
+153,37,Perempuan,12,Judo
+156,44,Laki-laki,13,Karate
+160,60,Perempuan,14,Karate
+162,48,Laki-laki,14,Karate
+155,40,Laki-laki,13,Karate
+150,44,Perempuan,12,Karate
+168,75,Laki-laki,14,Karate
+159,54,Laki-laki,14,Karate
+152,43,Perempuan,14,Karate
+159,54,Laki-laki,14,Karate
+169,53,Laki-laki,14,Karate
+154,38,Perempuan,13,Karate
+154,38,Perempuan,13,Karate
+175,52,Laki-laki,14,Atletik
+163,50,Perempuan,14,Panahan
+160,62,Laki-laki,13,Panahan
+157,54,Laki-laki,13,Panahan
+158,49,Perempuan,14,Panahan
+173,55,Laki-laki,15,Panahan
+167,60,Laki-laki,14,Panahan
+170,67,Perempuan,13,Panahan
+155,47,Perempuan,13,Panahan
+162,58,Laki-laki,13,Panahan
+158,48,Perempuan,13,Panahan
+159,41,Perempuan,13,Panahan
+153,47,Perempuan,13,Pencak Silat
+161,42,Laki-laki,14,Pencak Silat
+156,48,Laki-laki,14,Pencak Silat
+160,52,Laki-laki,13,Pencak Silat
+156,48,Perempuan,14,Pencak Silat
+165,57,Laki-laki,13,Pencak Silat
+155,40,Perempuan,13,Pencak Silat
+160,53,Laki-laki,14,Pencak Silat
+147,40,Perempuan,12,Pencak Silat
+159,40,Laki-laki,13,Pencak Silat
+158,42,Perempuan,13,Petanque
+165,48,Laki-laki,14,Petanque
+150,38,Perempuan,12,Renang
+167,52,Laki-laki,14,Renang
+157,51,Laki-laki,14,Renang
+165,55,Perempuan,13,Renang
+157,46,Laki-laki,12,Renang
+150,37,Laki-laki,12,Renang
+170,65,Laki-laki,13,Renang
+174,78,Laki-laki,14,Renang
+158,40,Laki-laki,14,Renang
+149,43,Perempuan,13,Renang
+165,42,Laki-laki,13,Renang
+150,36,Laki-laki,12,Renang
+163,52,Laki-laki,13,Sepak Bola
+160,50,Laki-laki,14,Sepak Bola
+165,49,Laki-laki,14,Sepak Bola
+164,49,Laki-laki,13,Sepak Bola
+164,45,Laki-laki,13,Sepak Bola
+161,49,Laki-laki,14,Sepak Bola
+171,72,Laki-laki,13,Sepak Bola
+160,50,Laki-laki,13,Sepak Bola
+167,45,Laki-laki,13,Sepak Bola
+155,35,Perempuan,13,Sepak Bola
+163,55,Laki-laki,14,Sepak Bola
+157,52,Laki-laki,13,Sepak Bola
+167,46,Laki-laki,14,Sepak Bola
+158,45,Perempuan,14,Sepatu Roda
+170,57,Laki-laki,14,Sepatu Roda
+165,45,Laki-laki,14,Sepatu Roda
+165,55,Laki-laki,14,Sepatu Roda
+154,46,Perempuan,14,Taekwondo
+162,59,Perempuan,14,Taekwondo
+160,46,Perempuan,14,Taekwondo
+164,50,Perempuan,14,Taekwondo
+159,46,Laki-laki,14,Taekwondo
+136,31,Laki-laki,12,Taekwondo
+155,45,Laki-laki,15,Taekwondo
+158,44,Perempuan,12,Taekwondo
+175,56,Laki-laki,14,Taekwondo
+158,46,Laki-laki,12,Taekwondo
+165,57,Laki-laki,12,Taekwondo
+159,49,Perempuan,14,Taekwondo
+152,42,Perempuan,13,Taekwondo
+151,36,Perempuan,13,Taekwondo
+158,49,Perempuan,12,Taekwondo
+153,36,Perempuan,13,Taekwondo
+155,47,Laki-laki,13,Taekwondo
+159,40,Perempuan,13,Taekwondo
+169,48,Laki-laki,14,Taekwondo
+169,65,Laki-laki,13,Tenis Meja
+149,44,Laki-laki,12,Tenis Lapangan
+157,56,Perempuan,12,Tenis Lapangan
+158,48,Perempuan,12,Tenis Lapangan
+165,68,Laki-laki,14,Tenis Lapangan
+166,47,Perempuan,13,Tenis Meja
+150,55,Laki-laki,12,Tenis Meja
+150,52,Laki-laki,13,Tenis Meja
+165,50,Laki-laki,14,Atletik
+168,56,Laki-laki,14,Bola Voli
+160,50,Perempuan,15,Bola Voli
+159,55,Perempuan,14,Bola Voli
+160,40,Laki-laki,14,Bola Voli
+168,44,Laki-laki,14,Bola Voli
+170,44,Laki-laki,14,Bola Voli
+167,42,Laki-laki,14,Bola Voli
+170,50,Perempuan,14,Bola Voli
+162,54,Laki-laki,14,Bola Voli
+158,48,Perempuan,14,Bola Voli
+157,43,Perempuan,13,Bola Voli
+155,54,Perempuan,14,Bola Voli
+169,53,Laki-laki,14,Bola Voli
+154,40,Laki-laki,13,Bola Voli
+161,45,Perempuan,13,Taekwondo
+164,45,Laki-laki,14,Sepak Bola
+160,52,Laki-laki,13,Sepak Bola
+160,52,Laki-laki,13,Sepak Bola
+150,34,Perempuan,13,Atletik
+170,81,Laki-laki,13,Atletik
+168,90,Laki-laki,12,Atletik
+170,50,Laki-laki,14,Atletik
+160,48,Laki-laki,14,Atletik
+160,52,Laki-laki,14,Atletik
+165,46,Laki-laki,14,Atletik
+165,47,Laki-laki,14,Atletik
+160,40,Laki-laki,14,Atletik
+158,38,Perempuan,12,Atletik
+158,38,Perempuan,12,Atletik
+155,53,Perempuan,13,Atletik
+160,65,Perempuan,14,Atletik
+174,68,Laki-laki,14,Atletik
+161,72,Perempuan,14,Atletik
+165,50,Perempuan,14,Atletik
+163,62,Laki-laki,14,Atletik
+163,62,Laki-laki,14,Atletik
+158,51,Perempuan,14,Atletik
+165,51,Laki-laki,14,Atletik
+164,48,Laki-laki,14,Atletik
+152,33,Perempuan,12,Atletik
+155,38,Perempuan,14,Atletik
+170,54,Laki-laki,14,Atletik
+163,62,Laki-laki,14,Atletik
+163,43,Laki-laki,13,Atletik
+153,30,Perempuan,14,Atletik
+169,68,Laki-laki,14,Atletik
+169,67,Laki-laki,14,Atletik
+169,67,Laki-laki,14,Atletik
+155,37,Perempuan,14,Atletik
+162,58,Laki-laki,14,Atletik
+165,45,Laki-laki,14,Atletik
+164,97,Laki-laki,14,Atletik
+172,75,Laki-laki,14,Atletik
+170,46,Laki-laki,14,Atletik
+175,81,Laki-laki,14,Atletik
+160,45,Laki-laki,14,Atletik
+165,56,Laki-laki,14,Atletik
+163,47,Laki-laki,14,Atletik
+163,47,Laki-laki,14,Atletik
+165,45,Laki-laki,13,Sepak Bola
+151,48,Perempuan,14,Atletik
+159,45,Laki-laki,13,Atletik
+179,53,Laki-laki,14,Atletik
+165,56,Laki-laki,14,Atletik
+150,50,Laki-laki,14,Atletik
+165,45,Laki-laki,14,Atletik
+170,51,Laki-laki,14,Atletik
+160,47,Laki-laki,14,Atletik
+173,43,Laki-laki,14,Atletik
+158,38,Laki-laki,12,Atletik
+168,47,Laki-laki,13,Atletik
+158,40,Perempuan,13,Atletik
+150,42,Laki-laki,12,Bulu Tangkis
+153,40,Laki-laki,13,Bulu Tangkis
+150,46,Laki-laki,13,Bulu Tangkis
+156,50,Laki-laki,12,Bulu Tangkis
+165,51,Laki-laki,14,Basket
+175,72,Laki-laki,13,Basket
+158,37,Laki-laki,14,Basket
+147,33,Laki-laki,14,Basket
+165,44,Laki-laki,13,Basket
+165,44,Laki-laki,13,Basket
+165,44,Laki-laki,13,Basket
+152,42,Laki-laki,12,Basket
+156,59,Laki-laki,13,Basket
+155,38,Perempuan,14,Basket
+165,51,Perempuan,13,Basket
+167,42,Laki-laki,14,Basket
+155,38,Perempuan,13,Basket
+164,50,Laki-laki,14,Basket
+160,40,Laki-laki,14,Basket
+153,45,Laki-laki,14,Basket
+160,40,Perempuan,14,Basket
+169,40,Laki-laki,12,Basket
+164,50,Laki-laki,14,Basket
+167,70,Laki-laki,14,Basket
+164,50,Laki-laki,14,Basket
+166,56,Laki-laki,14,Basket
+162,57,Laki-laki,12,Basket
+157,46,Laki-laki,13,Basket
+175,65,Laki-laki,13,Basket
+170,50,Laki-laki,14,Basket
+170,45,Laki-laki,13,Basket
+165,43,Laki-laki,13,Basket
+174,50,Laki-laki,13,Basket
+165,57,Laki-laki,12,Basket
+165,44,Laki-laki,13,Basket
+171,79,Laki-laki,13,Basket
+158,65,Laki-laki,14,Basket
+158,65,Laki-laki,14,Basket
+165,54,Laki-laki,14,Basket
+145,55,Laki-laki,12,Basket
+160,47,Laki-laki,13,Basket
+163,46,Laki-laki,14,Basket
+170,68,Laki-laki,14,Basket
+156,54,Laki-laki,13,Basket
+176,58,Laki-laki,13,Basket
+167,65,Laki-laki,14,Basket
+156,60,Laki-laki,13,Basket
+170,110,Laki-laki,14,Basket
+156,38,Laki-laki,14,Basket
+165,50,Perempuan,14,Basket
+164,52,Perempuan,14,Basket
+160,42,Perempuan,14,Basket
+171,45,Perempuan,14,Basket
+159,39,Perempuan,14,Basket
+165,41,Perempuan,14,Basket
+160,60,Laki-laki,13,Basket
+163,39,Perempuan,14,Basket
+161,58,Laki-laki,14,Basket
+150,58,Perempuan,12,Basket
+153,41,Perempuan,14,Basket
+157,51,Perempuan,14,Basket
+161,40,Laki-laki,13,Basket
+171,57,Laki-laki,14,Basket
+170,60,Laki-laki,13,Basket
+178,69,Laki-laki,14,Basket
+174,67,Laki-laki,14,Basket
+165,60,Laki-laki,14,Basket
+175,45,Laki-laki,14,Basket
+170,60,Laki-laki,14,Basket
+165,53,Laki-laki,14,Basket
+170,59,Laki-laki,14,Basket
+175,64,Laki-laki,14,Basket
+168,63,Laki-laki,13,Basket
+166,75,Laki-laki,14,Basket
+172,55,Laki-laki,14,Basket
+153,45,Perempuan,13,Basket
+155,43,Laki-laki,14,Basket
+170,57,Laki-laki,14,Basket
+175,72,Laki-laki,13,Basket
+179,64,Laki-laki,14,Basket
+160,45,Perempuan,14,Basket
+160,36,Laki-laki,14,Sepak Bola
+166,48,Laki-laki,12,Basket
+165,51,Laki-laki,13,Basket
+165,67,Laki-laki,14,Basket
+150,43,Laki-laki,14,Basket
+155,45,Perempuan,14,Basket
+169,79,Laki-laki,14,Basket
+164,40,Laki-laki,13,Basket
+164,53,Laki-laki,13,Basket
+168,52,Laki-laki,14,Basket
+163,54,Perempuan,13,Basket
+172,82,Laki-laki,14,Basket
+158,43,Laki-laki,14,Basket
+177,87,Laki-laki,14,Basket
+168,52,Laki-laki,14,Basket
+177,87,Laki-laki,14,Basket
+158,43,Laki-laki,14,Basket
+166,50,Laki-laki,14,Basket
+166,73,Laki-laki,14,Basket
+154,36,Laki-laki,14,Basket
+176,50,Laki-laki,14,Basket
+176,50,Laki-laki,14,Basket
+170,68,Laki-laki,13,Basket
+175,61,Perempuan,13,Bola Voli
+175,75,Laki-laki,13,Bola Voli
+158,42,Laki-laki,12,Bola Voli
+165,51,Laki-laki,14,Bola Voli
+160,49,Laki-laki,14,Bola Voli
+176,69,Laki-laki,13,Bola Voli
+172,65,Laki-laki,14,Bola Voli
+165,40,Laki-laki,14,Bola Voli
+160,35,Perempuan,12,Bola Voli
+184,75,Laki-laki,14,Bola Voli
+150,42,Perempuan,13,Bola Voli
+156,54,Perempuan,14,Bola Voli
+165,54,Laki-laki,13,Bola Voli
+178,73,Laki-laki,13,Bola Voli
+156,54,Laki-laki,14,Bola Voli
+163,38,Laki-laki,13,Bola Voli
+150,41,Laki-laki,12,Bola Voli
+155,47,Perempuan,13,Bola Voli
+155,37,Perempuan,13,Bola Voli
+167,46,Laki-laki,14,Bola Voli
+155,61,Perempuan,13,Bola Voli
+151,45,Perempuan,14,Bola Voli
+160,58,Perempuan,14,Bola Voli
+169,57,Perempuan,14,Bola Voli
+160,70,Perempuan,14,Bola Voli
+160,60,Perempuan,14,Bola Voli
+168,55,Perempuan,14,Bola Voli
+168,55,Laki-laki,14,Bola Voli
+150,33,Perempuan,14,Bola Voli
+163,49,Perempuan,14,Bola Voli
+156,60,Perempuan,13,Bola Voli
+150,38,Laki-laki,14,Bola Voli
+172,45,Laki-laki,14,Bola Voli
+145,54,Laki-laki,13,Bola Voli
+160,56,Laki-laki,13,Bola Voli
+155,53,Laki-laki,13,Bola Voli
+168,57,Laki-laki,13,Bola Voli
+158,43,Perempuan,12,Bola Voli
+158,40,Laki-laki,14,Bola Voli
+157,45,Laki-laki,14,Bola Voli
+170,55,Laki-laki,14,Bola Voli
+178,45,Laki-laki,14,Bola Voli
+169,45,Laki-laki,14,Bola Voli
+160,35,Laki-laki,13,Bola Voli
+175,56,Laki-laki,12,Bola Voli
+171,51,Laki-laki,14,Bola Voli
+165,43,Laki-laki,14,Bola Voli
+157,50,Perempuan,14,Bola Voli
+173,103,Laki-laki,14,Bola Voli
+164,46,Laki-laki,14,Bola Voli
+153,38,Laki-laki,14,Bola Voli
+154,33,Laki-laki,13,Bola Voli
+160,50,Laki-laki,14,Bulu Tangkis
+163,48,Laki-laki,14,Bulu Tangkis
+165,55,Laki-laki,13,Bulu Tangkis
+160,65,Laki-laki,14,Bulu Tangkis
+159,47,Laki-laki,14,Bulu Tangkis
+145,40,Laki-laki,13,Bulu Tangkis
+155,44,Perempuan,14,Bulu Tangkis
+143,33,Perempuan,12,Bulu Tangkis
+160,35,Laki-laki,13,Bulu Tangkis
+154,49,Perempuan,13,Bulu Tangkis
+140,45,Laki-laki,14,Bulu Tangkis
+159,65,Perempuan,13,Bulu Tangkis
+160,54,Laki-laki,14,Bulu Tangkis
+159,65,Perempuan,13,Bulu Tangkis
+160,55,Laki-laki,14,Bulu Tangkis
+158,55,Perempuan,14,Bulu Tangkis
+165,47,Laki-laki,13,Bulu Tangkis
+165,48,Perempuan,13,Bulu Tangkis
+162,53,Laki-laki,14,Bulu Tangkis
+143,35,Laki-laki,12,Bulu Tangkis
+146,36,Laki-laki,12,Bulu Tangkis
+158,53,Laki-laki,13,Bulu Tangkis
+157,42,Perempuan,12,Bulu Tangkis
+172,56,Laki-laki,13,Bulu Tangkis
+145,38,Laki-laki,12,Bulu Tangkis
+170,60,Laki-laki,13,Bulu Tangkis
+156,47,Perempuan,14,Bulu Tangkis
+168,60,Laki-laki,14,Bulu Tangkis
+160,51,Laki-laki,13,Bulu Tangkis
+147,42,Perempuan,13,Bulu Tangkis
+160,52,Laki-laki,13,Bulu Tangkis
+157,56,Laki-laki,14,Bulu Tangkis
+160,49,Perempuan,13,Bulu Tangkis
+160,57,Laki-laki,13,Futsal
+160,55,Laki-laki,14,Futsal
+164,45,Laki-laki,13,Futsal
+155,77,Laki-laki,13,Futsal
+165,60,Laki-laki,13,Futsal
+162,45,Laki-laki,14,Futsal
+173,50,Laki-laki,14,Futsal
+165,60,Laki-laki,13,Futsal
+151,48,Laki-laki,13,Futsal
+160,55,Laki-laki,14,Futsal
+160,47,Laki-laki,13,Futsal
+166,50,Laki-laki,13,Futsal
+153,47,Laki-laki,13,Futsal
+158,45,Laki-laki,14,Futsal
+169,54,Laki-laki,14,Futsal
+151,34,Laki-laki,12,Futsal
+165,48,Laki-laki,14,Futsal
+151,48,Laki-laki,13,Futsal
+167,49,Laki-laki,14,Futsal
+173,81,Laki-laki,14,Futsal
+160,55,Laki-laki,14,Futsal
+153,43,Laki-laki,14,Futsal
+168,48,Laki-laki,14,Futsal
+168,48,Laki-laki,14,Futsal
+152,41,Laki-laki,13,Futsal
+157,43,Laki-laki,12,Futsal
+155,45,Laki-laki,13,Futsal
+156,44,Laki-laki,13,Futsal
+160,55,Laki-laki,14,Futsal
+168,50,Laki-laki,14,Futsal
+161,43,Laki-laki,14,Futsal
+160,50,Laki-laki,13,Futsal
+165,60,Laki-laki,14,Futsal
+150,40,Laki-laki,14,Futsal
+150,40,Laki-laki,14,Futsal
+149,43,Laki-laki,13,Futsal
+150,40,Laki-laki,14,Futsal
+146,32,Laki-laki,13,Futsal
+154,37,Laki-laki,14,Futsal
+162,70,Laki-laki,14,Futsal
+167,49,Laki-laki,14,Futsal
+158,39,Laki-laki,14,Futsal
+170,49,Laki-laki,13,Futsal
+155,55,Laki-laki,13,Futsal
+168,51,Laki-laki,14,Futsal
+172,55,Laki-laki,14,Futsal
+150,40,Laki-laki,12,Futsal
+164,45,Laki-laki,15,Futsal
+165,60,Laki-laki,14,Futsal
+163,58,Laki-laki,13,Futsal
+160,63,Laki-laki,12,Futsal
+170,65,Laki-laki,14,Futsal
+166,65,Laki-laki,14,Futsal
+170,67,Laki-laki,14,Futsal
+169,63,Laki-laki,14,Futsal
+172,68,Laki-laki,12,Futsal
+169,68,Laki-laki,13,Futsal
+162,45,Laki-laki,14,Futsal
+165,60,Laki-laki,13,Futsal
+165,46,Laki-laki,14,Futsal
+148,30,Laki-laki,13,Futsal
+163,42,Laki-laki,13,Futsal
+170,46,Laki-laki,14,Futsal
+140,40,Laki-laki,14,Futsal
+164,60,Laki-laki,13,Futsal
+155,40,Perempuan,12,Judo
+155,46,Laki-laki,12,Judo
+153,47,Laki-laki,11,Judo
+165,71,Laki-laki,15,Judo
+154,55,Laki-laki,14,Judo
+153,47,Laki-laki,14,Judo
+154,74,Laki-laki,13,Judo
+150,59,Laki-laki,14,Judo
+165,62,Laki-laki,17,Judo
+150,50,Laki-laki,12,Judo
+150,40,Laki-laki,14,Karate
+153,44,Perempuan,12,Karate
+152,39,Laki-laki,13,Karate
+158,41,Perempuan,12,Karate
+158,41,Perempuan,12,Karate
+170,56,Laki-laki,13,Karate
+156,47,Laki-laki,14,Karate
+160,49,Laki-laki,14,Karate
+150,56,Laki-laki,13,Karate
+164,61,Perempuan,13,Karate
+161,50,Perempuan,14,Karate
+150,38,Laki-laki,12,Karate
+160,49,Laki-laki,13,Karate
+158,53,Perempuan,14,Karate
+160,43,Perempuan,12,Karate
+152,39,Laki-laki,13,Karate
+155,38,Perempuan,12,Karate
+158,50,Perempuan,12,Karate
+160,55,Laki-laki,12,Karate
+155,49,Perempuan,14,Karate
+147,33,Perempuan,14,Karate
+158,53,Perempuan,13,Karate
+150,38,Perempuan,14,Karate
+155,59,Perempuan,13,Karate
+148,40,Laki-laki,12,Karate
+145,37,Perempuan,11,Karate
+160,44,Perempuan,14,Karate
+155,38,Laki-laki,14,Sepak Bola
+159,46,Laki-laki,14,Atletik
+153,36,Perempuan,14,Atletik
+153,36,Perempuan,14,Atletik
+155,49,Perempuan,13,Panahan
+163,62,Laki-laki,13,Panahan
+156,59,Perempuan,15,Panahan
+149,59,Laki-laki,15,Panahan
+170,80,Laki-laki,15,Panahan
+149,59,Laki-laki,15,Panahan
+162,48,Perempuan,14,Panahan
+169,71,Laki-laki,13,Panahan
+157,73,Perempuan,14,Panahan
+156,46,Perempuan,13,Panahan
+150,50,Perempuan,11,Panahan
+159,58,Perempuan,14,Panahan
+171,98,Laki-laki,13,Panahan
+172,85,Laki-laki,15,Panahan
+165,60,Laki-laki,13,Panahan
+168,85,Perempuan,14,Panahan
+160,57,Perempuan,14,Pencak Silat
+160,55,Laki-laki,13,Pencak Silat
+150,40,Laki-laki,12,Pencak Silat
+144,36,Perempuan,13,Pencak Silat
+154,40,Perempuan,13,Pencak Silat
+165,40,Perempuan,14,Pencak Silat
+169,51,Laki-laki,14,Pencak Silat
+157,42,Perempuan,14,Pencak Silat
+156,46,Perempuan,14,Pencak Silat
+152,47,Laki-laki,15,Pencak Silat
+155,42,Laki-laki,13,Pencak Silat
+160,41,Laki-laki,14,Pencak Silat
+155,42,Laki-laki,13,Pencak Silat
+162,42,Laki-laki,13,Pencak Silat
+150,36,Laki-laki,13,Pencak Silat
+152,54,Perempuan,13,Pencak Silat
+157,39,Laki-laki,14,Pencak Silat
+160,55,Perempuan,13,Pencak Silat
+155,38,Perempuan,13,Pencak Silat
+148,34,Laki-laki,12,Pencak Silat
+160,55,Laki-laki,14,Pencak Silat
+162,52,Laki-laki,14,Pencak Silat
+164,55,Laki-laki,14,Pencak Silat
+153,40,Laki-laki,13,Pencak Silat
+150,37,Perempuan,12,Pencak Silat
+165,42,Laki-laki,14,Pencak Silat
+165,48,Laki-laki,14,Pencak Silat
+143,42,Laki-laki,12,Pencak Silat
+167,55,Laki-laki,14,Pencak Silat
+165,55,Laki-laki,13,Pencak Silat
+170,49,Laki-laki,14,Pencak Silat
+166,47,Laki-laki,14,Pencak Silat
+160,55,Laki-laki,14,Pencak Silat
+160,64,Laki-laki,13,Pencak Silat
+165,71,Laki-laki,14,Pencak Silat
+166,47,Laki-laki,14,Pencak Silat
+148,41,Perempuan,13,Pencak Silat
+158,34,Laki-laki,14,Pencak Silat
+165,54,Laki-laki,14,Pencak Silat
+164,56,Laki-laki,13,Pencak Silat
+155,46,Perempuan,14,Pencak Silat
+140,33,Perempuan,12,Pencak Silat
+168,57,Laki-laki,14,Pencak Silat
+158,36,Perempuan,14,Pencak Silat
+158,41,Perempuan,13,Pencak Silat
+150,40,Laki-laki,13,Pencak Silat
+165,47,Laki-laki,13,Pencak Silat
+155,39,Laki-laki,13,Pencak Silat
+150,41,Perempuan,14,Pencak Silat
+160,52,Laki-laki,14,Pencak Silat
+142,34,Laki-laki,12,Pencak Silat
+157,56,Laki-laki,14,Pencak Silat
+160,54,Laki-laki,12,Pencak Silat
+150,31,Perempuan,12,Pencak Silat
+145,36,Perempuan,12,Pencak Silat
+168,49,Laki-laki,14,Pencak Silat
+168,49,Laki-laki,14,Pencak Silat
+155,40,Perempuan,14,Pencak Silat
+142,34,Laki-laki,14,Pencak Silat
+160,47,Laki-laki,14,Pencak Silat
+160,45,Perempuan,13,Pencak Silat
+167,51,Laki-laki,14,Pencak Silat
+155,46,Laki-laki,13,Pencak Silat
+152,52,Perempuan,14,Pencak Silat
+165,45,Laki-laki,13,Pencak Silat
+160,59,Perempuan,14,Pencak Silat
+160,45,Laki-laki,13,Pencak Silat
+155,42,Perempuan,12,Pencak Silat
+158,36,Perempuan,13,Pencak Silat
+156,56,Laki-laki,14,Pencak Silat
+155,54,Perempuan,12,Pencak Silat
+168,52,Laki-laki,14,Pencak Silat
+146,47,Perempuan,14,Pencak Silat
+175,52,Laki-laki,14,Pencak Silat
+169,53,Laki-laki,14,Pencak Silat
+155,39,Perempuan,14,Pencak Silat
+160,56,Perempuan,14,Pencak Silat
+155,46,Laki-laki,14,Pencak Silat
+149,35,Perempuan,14,Pencak Silat
+157,38,Laki-laki,12,Pencak Silat
+147,40,Perempuan,12,Pencak Silat
+167,47,Laki-laki,14,Pencak Silat
+155,41,Perempuan,14,Pencak Silat
+156,39,Perempuan,13,Pencak Silat
+160,47,Laki-laki,14,Pencak Silat
+163,40,Laki-laki,14,Pencak Silat
+163,40,Laki-laki,14,Pencak Silat
+158,55,Laki-laki,13,Pencak Silat
+152,39,Perempuan,14,Pencak Silat
+164,52,Laki-laki,13,Pencak Silat
+155,41,Perempuan,13,Pencak Silat
+150,33,Laki-laki,14,Pencak Silat
+160,47,Laki-laki,13,Pencak Silat
+166,51,Laki-laki,15,Pencak Silat
+155,35,Perempuan,12,Pencak Silat
+163,49,Laki-laki,14,Pencak Silat
+154,48,Perempuan,13,Pencak Silat
+156,45,Laki-laki,13,Pencak Silat
+167,50,Perempuan,13,Petanque
+157,40,Perempuan,13,Petanque
+159,45,Laki-laki,14,Petanque
+158,56,Perempuan,12,Petanque
+167,57,Laki-laki,12,Petanque
+160,45,Perempuan,13,Petanque
+159,70,Laki-laki,13,Petanque
+159,48,Laki-laki,13,Petanque
+158,45,Perempuan,13,Petanque
+160,45,Perempuan,13,Petanque
+157,46,Laki-laki,14,Petanque
+151,40,Perempuan,13,Petanque
+155,32,Perempuan,13,Petanque
+150,43,Perempuan,14,Petanque
+140,50,Laki-laki,14,Petanque
+160,75,Laki-laki,14,Petanque
+156,50,Laki-laki,14,Petanque
+151,58,Perempuan,13,Petanque
+165,80,Laki-laki,13,Petanque
+165,80,Laki-laki,13,Petanque
+170,50,Laki-laki,12,Sepak Bola
+157,45,Perempuan,14,Pencak Silat
+153,43,Laki-laki,12,Sepak Bola
+167,56,Laki-laki,14,Futsal
+158,58,Perempuan,14,Renang
+162,47,Perempuan,13,Renang
+158,47,Perempuan,13,Renang
+158,47,Perempuan,13,Renang
+155,43,Perempuan,13,Renang
+162,55,Laki-laki,12,Renang
+165,52,Perempuan,13,Renang
+162,55,Laki-laki,12,Renang
+157,48,Perempuan,12,Renang
+164,49,Perempuan,13,Renang
+148,44,Perempuan,13,Renang
+160,52,Laki-laki,12,Renang
+160,52,Laki-laki,12,Renang
+158,38,Perempuan,14,Renang
+160,53,Perempuan,13,Renang
+146,35,Laki-laki,14,Renang
+166,50,Perempuan,14,Renang
+152,38,Perempuan,13,Renang
+158,49,Laki-laki,14,Renang
+155,45,Laki-laki,12,Renang
+165,50,Laki-laki,13,Sepak Bola
+168,65,Laki-laki,13,Sepak Bola
+172,60,Laki-laki,14,Sepak Bola
+163,49,Laki-laki,13,Sepak Bola
+161,49,Laki-laki,13,Sepak Bola
+159,42,Laki-laki,12,Sepak Bola
+167,72,Laki-laki,14,Sepak Bola
+170,40,Laki-laki,12,Sepak Bola
+159,40,Laki-laki,12,Sepak Bola
+160,45,Laki-laki,13,Sepak Bola
+168,57,Laki-laki,13,Sepak Bola
+167,46,Laki-laki,13,Sepak Bola
+170,40,Laki-laki,12,Sepak Bola
+155,40,Laki-laki,13,Sepak Bola
+166,45,Laki-laki,14,Sepak Bola
+167,48,Laki-laki,14,Sepak Bola
+162,44,Laki-laki,13,Sepak Bola
+165,50,Laki-laki,13,Sepak Bola
+170,54,Laki-laki,13,Sepak Bola
+170,54,Laki-laki,13,Sepak Bola
+165,48,Laki-laki,14,Sepak Bola
+168,48,Laki-laki,13,Sepak Bola
+164,41,Laki-laki,13,Sepak Bola
+156,38,Laki-laki,13,Sepak Bola
+156,41,Laki-laki,13,Sepak Bola
+155,40,Laki-laki,13,Sepak Bola
+160,45,Laki-laki,13,Sepak Bola
+165,56,Laki-laki,14,Sepak Bola
+160,57,Laki-laki,14,Sepak Bola
+145,36,Laki-laki,14,Sepak Bola
+169,52,Laki-laki,13,Sepak Bola
+172,60,Laki-laki,14,Sepak Bola
+155,35,Laki-laki,12,Sepak Bola
+165,60,Laki-laki,13,Sepak Bola
+157,43,Laki-laki,13,Sepak Bola
+146,37,Laki-laki,13,Sepak Bola
+166,40,Laki-laki,12,Sepak Bola
+159,39,Laki-laki,12,Sepak Bola
+159,39,Laki-laki,13,Sepak Bola
+153,42,Laki-laki,14,Sepak Bola
+162,38,Laki-laki,12,Sepak Bola
+160,45,Laki-laki,14,Sepak Bola
+173,85,Laki-laki,14,Sepak Bola
+155,35,Laki-laki,13,Sepak Bola
+162,50,Laki-laki,13,Sepak Bola
+167,55,Laki-laki,14,Sepak Bola
+160,40,Laki-laki,14,Sepak Bola
+155,42,Laki-laki,14,Sepak Bola
+166,50,Laki-laki,14,Sepak Bola
+170,55,Laki-laki,13,Sepak Bola
+170,50,Laki-laki,13,Sepak Bola
+155,64,Laki-laki,13,Sepak Bola
+156,45,Laki-laki,14,Sepak Bola
+170,55,Laki-laki,13,Sepak Bola
+163,47,Laki-laki,14,Sepak Bola
+170,55,Laki-laki,13,Sepak Bola
+170,55,Laki-laki,13,Sepak Bola
+163,50,Laki-laki,14,Sepak Bola
+165,44,Laki-laki,14,Sepak Bola
+156,45,Laki-laki,14,Sepak Bola
+156,40,Laki-laki,13,Sepak Bola
+153,33,Laki-laki,13,Sepak Bola
+156,41,Laki-laki,13,Sepak Bola
+160,45,Laki-laki,14,Sepak Bola
+157,38,Laki-laki,13,Sepak Bola
+163,44,Laki-laki,13,Sepak Bola
+164,50,Laki-laki,14,Sepak Bola
+149,39,Laki-laki,14,Sepak Bola
+172,75,Laki-laki,14,Sepak Bola
+153,35,Laki-laki,14,Sepak Bola
+163,43,Laki-laki,14,Sepak Bola
+158,50,Laki-laki,13,Sepak Bola
+154,40,Laki-laki,14,Sepak Bola
+154,40,Laki-laki,14,Sepak Bola
+156,40,Laki-laki,13,Sepak Bola
+155,43,Laki-laki,13,Sepak Bola
+156,42,Laki-laki,14,Sepak Bola
+169,60,Laki-laki,13,Sepak Bola
+154,40,Laki-laki,14,Sepak Bola
+160,49,Laki-laki,14,Sepak Bola
+169,60,Laki-laki,13,Sepak Bola
+159,51,Laki-laki,14,Sepak Bola
+165,45,Laki-laki,14,Sepak Bola
+155,45,Laki-laki,13,Sepak Bola
+169,60,Laki-laki,13,Sepak Bola
+155,38,Laki-laki,14,Sepak Bola
+165,45,Laki-laki,13,Sepak Bola
+165,50,Laki-laki,13,Sepak Bola
+160,40,Laki-laki,14,Sepak Bola
+160,40,Laki-laki,13,Sepak Bola
+160,45,Laki-laki,13,Sepak Bola
+166,52,Laki-laki,13,Sepak Bola
+158,35,Laki-laki,12,Sepak Bola
+175,35,Laki-laki,14,Sepak Bola
+165,50,Laki-laki,13,Sepak Bola
+150,35,Laki-laki,13,Sepak Bola
+144,40,Laki-laki,13,Sepak Bola
+165,42,Laki-laki,14,Sepak Bola
+157,43,Laki-laki,14,Sepak Bola
+158,48,Laki-laki,12,Sepak Bola
+155,40,Laki-laki,14,Sepak Bola
+160,45,Laki-laki,14,Sepak Bola
+160,50,Laki-laki,13,Sepak Bola
+170,46,Laki-laki,14,Sepak Bola
+160,60,Laki-laki,14,Sepak Bola
+160,60,Laki-laki,14,Sepak Bola
+158,50,Laki-laki,14,Sepak Bola
+160,42,Laki-laki,14,Sepak Bola
+146,32,Laki-laki,13,Sepak Bola
+162,50,Laki-laki,14,Sepak Bola
+155,45,Laki-laki,14,Sepak Bola
+169,55,Laki-laki,14,Sepak Bola
+166,52,Laki-laki,14,Sepak Bola
+160,45,Laki-laki,14,Sepak Bola
+162,52,Laki-laki,13,Sepak Bola
+157,48,Laki-laki,14,Sepak Bola
+165,47,Laki-laki,14,Sepak Bola
+164,75,Laki-laki,14,Sepak Bola
+160,55,Laki-laki,14,Sepak Bola
+172,50,Laki-laki,14,Sepak Bola
+160,42,Laki-laki,14,Sepak Bola
+158,45,Laki-laki,14,Sepak Bola
+149,41,Laki-laki,13,Sepak Bola
+174,58,Laki-laki,9,Sepak Bola
+157,48,Laki-laki,14,Sepak Bola
+154,45,Laki-laki,14,Sepak Bola
+162,58,Laki-laki,13,Sepak Bola
+154,34,Laki-laki,14,Sepak Bola
+150,49,Laki-laki,14,Sepak Bola
+160,43,Laki-laki,14,Sepak Bola
+167,56,Laki-laki,14,Sepak Bola
+153,43,Laki-laki,14,Sepak Bola
+161,53,Laki-laki,14,Sepak Bola
+158,43,Laki-laki,14,Sepak Bola
+141,34,Laki-laki,13,Sepak Bola
+168,62,Laki-laki,14,Sepak Bola
+165,55,Laki-laki,14,Sepak Bola
+173,55,Laki-laki,17,Sepak Bola
+165,52,Laki-laki,13,Sepak Bola
+157,45,Laki-laki,12,Sepak Bola
+160,48,Laki-laki,12,Sepak Bola
+150,42,Laki-laki,12,Sepak Bola
+160,53,Laki-laki,13,Sepak Bola
+163,50,Laki-laki,13,Sepak Bola
+158,54,Laki-laki,14,Sepak Bola
+164,42,Laki-laki,13,Sepak Bola
+164,42,Laki-laki,13,Sepak Bola
+165,56,Laki-laki,14,Sepak Bola
+165,56,Laki-laki,14,Sepak Bola
+172,68,Laki-laki,13,Sepak Bola
+166,59,Laki-laki,14,Sepak Bola
+165,57,Laki-laki,14,Sepak Bola
+166,59,Laki-laki,14,Sepak Bola
+169,63,Laki-laki,14,Sepak Bola
+164,59,Laki-laki,14,Sepak Bola
+170,49,Laki-laki,12,Sepak Bola
+161,48,Laki-laki,14,Sepak Bola
+157,48,Laki-laki,14,Sepak Bola
+153,43,Laki-laki,14,Sepak Bola
+153,43,Laki-laki,14,Sepak Bola
+160,55,Laki-laki,14,Sepak Bola
+163,51,Laki-laki,14,Sepak Bola
+155,45,Laki-laki,14,Sepak Bola
+157,40,Laki-laki,13,Sepak Bola
+160,50,Laki-laki,14,Sepak Bola
+167,63,Laki-laki,14,Sepak Bola
+165,55,Laki-laki,14,Sepak Bola
+165,57,Laki-laki,14,Sepak Bola
+143,44,Laki-laki,12,Sepak Bola
+163,51,Laki-laki,13,Sepak Bola
+162,70,Laki-laki,14,Sepak Bola
+170,55,Laki-laki,14,Sepak Bola
+155,38,Laki-laki,13,Sepak Bola
+169,58,Laki-laki,13,Sepak Bola
+160,48,Laki-laki,14,Sepak Bola
+172,62,Laki-laki,13,Sepak Bola
+160,43,Laki-laki,12,Sepak Bola
+157,42,Laki-laki,12,Sepak Bola
+168,57,Laki-laki,14,Sepak Bola
+164,48,Laki-laki,14,Sepak Bola
+159,50,Laki-laki,12,Sepak Bola
+158,64,Laki-laki,13,Sepak Bola
+162,58,Laki-laki,14,Sepak Bola
+160,48,Laki-laki,14,Sepak Bola
+179,65,Laki-laki,14,Sepak Bola
+178,62,Laki-laki,14,Sepak Bola
+165,50,Laki-laki,13,Sepak Bola
+163,47,Laki-laki,14,Sepak Bola
+156,46,Laki-laki,14,Sepak Bola
+164,51,Laki-laki,13,Sepak Bola
+157,40,Laki-laki,13,Sepak Bola
+158,30,Laki-laki,14,Sepak Bola
+163,50,Laki-laki,14,Sepak Bola
+162,48,Laki-laki,14,Sepak Bola
+170,60,Laki-laki,14,Sepak Bola
+164,45,Laki-laki,14,Sepak Bola
+168,40,Laki-laki,14,Sepak Bola
+160,55,Laki-laki,14,Sepak Bola
+145,50,Perempuan,13,Sepatu Roda
+150,30,Perempuan,12,Sepatu Roda
+167,50,Laki-laki,13,Sepatu Roda
+158,38,Laki-laki,12,Sepatu Roda
+170,49,Laki-laki,14,Sepatu Roda
+155,53,Perempuan,13,Sepatu Roda
+171,55,Perempuan,14,Sepatu Roda
+155,38,Perempuan,14,Sepatu Roda
+157,42,Laki-laki,13,Pencak Silat
+157,43,Perempuan,13,Pencak Silat
+163,46,Laki-laki,14,Pencak Silat
+165,50,Perempuan,14,Taekwondo
+163,51,Perempuan,13,Taekwondo
+160,49,Perempuan,12,Taekwondo
+156,44,Perempuan,13,Taekwondo
+145,35,Laki-laki,13,Taekwondo
+150,44,Laki-laki,14,Taekwondo
+155,53,Perempuan,13,Taekwondo
+170,50,Laki-laki,14,Taekwondo
+164,45,Laki-laki,13,Taekwondo
+150,35,Perempuan,12,Taekwondo
+160,52,Perempuan,13,Taekwondo
+155,44,Perempuan,14,Taekwondo
+168,52,Laki-laki,14,Taekwondo
+158,43,Perempuan,13,Taekwondo
+156,49,Perempuan,15,Taekwondo
+150,37,Perempuan,13,Taekwondo
+160,65,Laki-laki,13,Taekwondo
+156,64,Perempuan,12,Taekwondo
+135,31,Laki-laki,12,Taekwondo
+166,45,Laki-laki,14,Taekwondo
+159,46,Laki-laki,14,Taekwondo
+157,42,Laki-laki,13,Taekwondo
+175,53,Laki-laki,14,Taekwondo
+167,39,Laki-laki,13,Taekwondo
+160,39,Perempuan,13,Taekwondo
+156,43,Perempuan,13,Taekwondo
+159,62,Perempuan,13,Taekwondo
+160,58,Perempuan,14,Taekwondo
+157,47,Perempuan,12,Taekwondo
+163,49,Perempuan,14,Taekwondo
+156,45,Perempuan,14,Taekwondo
+150,39,Laki-laki,13,Taekwondo
+163,55,Laki-laki,14,Taekwondo
+150,39,Laki-laki,13,Taekwondo
+156,54,Perempuan,14,Taekwondo
+155,43,Laki-laki,13,Taekwondo
+154,39,Laki-laki,14,Taekwondo
+156,42,Perempuan,12,Taekwondo
+168,59,Laki-laki,13,Taekwondo
+159,57,Laki-laki,14,Taekwondo
+140,39,Perempuan,12,Taekwondo
+155,40,Laki-laki,13,Taekwondo
+160,50,Laki-laki,14,Taekwondo
+160,43,Laki-laki,14,Taekwondo
+160,43,Laki-laki,14,Taekwondo
+153,42,Laki-laki,14,Taekwondo
+153,56,Perempuan,12,Taekwondo
+158,40,Perempuan,13,Taekwondo
+150,45,Perempuan,12,Taekwondo
+140,35,Perempuan,14,Taekwondo
+157,41,Perempuan,13,Taekwondo
+168,54,Laki-laki,13,Taekwondo
+168,54,Laki-laki,13,Taekwondo
+146,39,Laki-laki,13,Taekwondo
+153,42,Laki-laki,15,Taekwondo
+153,42,Laki-laki,13,Taekwondo
+165,48,Laki-laki,13,Taekwondo
+160,38,Perempuan,13,Taekwondo
+150,30,Laki-laki,12,Taekwondo
+158,50,Perempuan,13,Taekwondo
+154,46,Perempuan,14,Taekwondo
+150,42,Perempuan,12,Taekwondo
+151,50,Perempuan,13,Taekwondo
+166,51,Laki-laki,12,Taekwondo
+155,43,Perempuan,13,Taekwondo
+168,56,Laki-laki,13,Taekwondo
+152,38,Perempuan,13,Taekwondo
+155,52,Laki-laki,12,Taekwondo
+155,52,Laki-laki,12,Taekwondo
+156,45,Laki-laki,14,Taekwondo
+157,39,Laki-laki,13,Taekwondo
+156,45,Laki-laki,13,Taekwondo
+153,49,Perempuan,14,Taekwondo
+170,65,Perempuan,13,Taekwondo
+150,34,Perempuan,12,Taekwondo
+163,51,Laki-laki,14,Taekwondo
+167,52,Laki-laki,13,Taekwondo
+159,44,Perempuan,12,Taekwondo
+166,41,Laki-laki,14,Atletik
+166,53,Laki-laki,14,Taekwondo
+155,43,Perempuan,14,Taekwondo
+148,37,Perempuan,13,Taekwondo
+158,42,Perempuan,13,Pencak Silat
+150,47,Perempuan,14,Tenis Lapangan
+163,70,Laki-laki,13,Tenis Lapangan
+149,44,Laki-laki,12,Tenis Lapangan
+157,56,Perempuan,12,Tenis Lapangan
+172,62,Laki-laki,15,Tenis Lapangan
+157,56,Perempuan,12,Tenis Lapangan
+149,44,Laki-laki,12,Tenis Lapangan
+176,87,Laki-laki,14,Tenis Lapangan
+163,70,Laki-laki,13,Tenis Lapangan
+153,47,Perempuan,14,Tenis Lapangan
+165,68,Laki-laki,14,Tenis Lapangan
+172,62,Laki-laki,15,Tenis Lapangan
+176,87,Laki-laki,14,Tenis Lapangan
+155,46,Laki-laki,13,Tenis Meja
+168,48,Perempuan,13,Tenis Meja
+158,65,Perempuan,13,Tenis Meja
+152,34,Laki-laki,12,Tenis Meja
+150,48,Laki-laki,14,Tenis Meja
+160,55,Laki-laki,14,Tenis Meja
+157,47,Laki-laki,14,Tenis Meja
+170,75,Laki-laki,14,Tenis Meja
+160,50,Perempuan,15,Tenis Meja
+165,46,Laki-laki,15,Tenis Meja
+150,43,Laki-laki,12,Tenis Meja
+142,37,Laki-laki,13,Tenis Meja
+135,35,Laki-laki,12,Tenis Meja
+160,40,Laki-laki,13,Tenis Meja
+165,53,Laki-laki,14,Tenis Meja
+146,40,Perempuan,12,Tenis Meja
+150,40,Laki-laki,13,Tenis Meja
+165,54,Laki-laki,14,Tenis Meja
+160,40,Perempuan,13,Tenis Meja
+170,50,Laki-laki,14,Tenis Meja
+160,45,Perempuan,14,Tenis Meja
+163,64,Laki-laki,13,Tenis Lapangan
+177,87,Laki-laki,14,Atletik
+175,59,Laki-laki,15,Atletik
+155,58,Laki-laki,13,Atletik
+175,50,Laki-laki,14,Bola Voli
+162,42,Laki-laki,13,Bola Voli
+172,56,Laki-laki,14,Bola Voli
+172,56,Laki-laki,14,Bola Voli
+160,55,Perempuan,14,Bola Voli
+160,50,Perempuan,13,Bola Voli
+173,50,Laki-laki,13,Bola Voli
+155,54,Perempuan,14,Bola Voli
+160,55,Perempuan,14,Bola Voli
+160,55,Perempuan,12,Bola Voli
+167,50,Laki-laki,14,Bola Voli
+150,42,Perempuan,14,Bola Voli
+161,71,Perempuan,12,Bola Voli
+155,60,Laki-laki,12,Bola Voli
+151,56,Laki-laki,12,Bola Voli
+150,40,Perempuan,14,Bola Voli
+152,40,Perempuan,13,Bola Voli
+158,41,Perempuan,13,Bola Voli
+160,47,Laki-laki,14,Bola Voli
+168,50,Laki-laki,14,Bola Voli
+168,58,Laki-laki,14,Bola Voli
+158,50,Laki-laki,13,Bola Voli
+158,50,Laki-laki,14,Bola Voli
+168,58,Laki-laki,13,Bola Voli
+160,60,Laki-laki,13,Bola Voli
+158,50,Laki-laki,13,Bola Voli
+158,55,Laki-laki,14,Bola Voli
+165,55,Laki-laki,14,Bola Voli
+158,48,Perempuan,14,Bola Voli
+157,57,Perempuan,13,Bola Voli
+157,45,Perempuan,14,Bola Voli
+158,50,Perempuan,14,Bola Voli
+158,58,Perempuan,14,Bola Voli
+158,58,Perempuan,14,Bola Voli
+155,50,Perempuan,14,Bola Voli
+160,50,Perempuan,12,Bola Voli
+150,50,Perempuan,13,Bola Voli
+162,52,Perempuan,14,Bola Voli
+160,60,Perempuan,14,Bola Voli
+149,36,Laki-laki,12,Bola Voli
+151,40,Perempuan,13,Bola Voli
+153,45,Perempuan,14,Bola Voli
+155,45,Perempuan,14,Bola Voli
+130,44,Perempuan,14,Bola Voli
+153,42,Perempuan,13,Bola Voli
+167,65,Laki-laki,14,Bola Voli
+151,42,Perempuan,13,Bola Voli
+168,58,Laki-laki,14,Bola Voli
+168,55,Laki-laki,14,Bola Voli
+145,40,Laki-laki,13,Bola Voli
+145,40,Laki-laki,13,Bola Voli
+145,40,Laki-laki,13,Bola Voli
+149,60,Laki-laki,13,Bola Voli
+155,57,Laki-laki,13,Bola Voli
+150,47,Laki-laki,14,Bola Voli
+159,48,Perempuan,12,Bola Voli
+160,50,Perempuan,14,Bola Voli
+159,49,Perempuan,13,Bola Voli
+160,50,Perempuan,14,Bola Voli
+159,49,Perempuan,14,Bola Voli
+165,49,Perempuan,14,Bola Voli
+159,48,Perempuan,14,Bola Voli
+163,46,Perempuan,14,Bola Voli
+160,60,Laki-laki,13,Bola Voli
+167,71,Laki-laki,14,Bola Voli
+177,80,Laki-laki,14,Bola Voli
+180,85,Laki-laki,14,Bola Voli
+180,80,Laki-laki,14,Bola Voli
+165,50,Perempuan,14,Bola Voli
+177,80,Laki-laki,14,Bola Voli
+156,40,Perempuan,12,Bola Voli
+150,45,Perempuan,12,Bola Voli
+164,47,Laki-laki,14,Bola Voli
+165,68,Laki-laki,14,Bola Voli
+165,46,Laki-laki,14,Bola Voli
+150,41,Perempuan,12,Bola Voli
+150,40,Perempuan,14,Bola Voli
+155,45,Perempuan,13,Bola Voli
+165,50,Perempuan,13,Bola Voli
+150,50,Laki-laki,14,Bola Voli
+165,50,Perempuan,13,Bola Voli
+156,50,Perempuan,12,Bola Voli
+156,50,Perempuan,12,Bola Voli
+156,50,Laki-laki,14,Bola Voli
+170,70,Laki-laki,14,Bola Voli
+176,56,Laki-laki,14,Bola Voli
+148,37,Laki-laki,13,Bola Voli
+172,52,Laki-laki,14,Bola Voli
+159,61,Laki-laki,14,Bola Voli
+172,52,Laki-laki,14,Bola Voli
+170,57,Laki-laki,14,Bola Voli
+158,46,Laki-laki,14,Bola Voli
+150,39,Perempuan,13,Bola Voli
+149,48,Laki-laki,14,Bola Voli
+145,40,Laki-laki,13,Bola Voli
+160,51,Laki-laki,14,Bola Voli
+166,55,Laki-laki,14,Futsal
